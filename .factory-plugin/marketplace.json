@@ -1,0 +1,22 @@
+{
+  "name": "klingai-droid-plugins",
+  "description": "Official Kling AI (Global & China Mainland) plugins for Factory Droid.",
+  "owner": {
+    "name": "KLING AI Pte Ltd",
+    "email": "chenweibiao@kling.ai"
+  },
+  "plugins": [
+    {
+      "name": "kling-ai",
+      "description": "Kling AI Global Remote MCP (https://kling.ai/mcp/plugin) with Kling 4.5 Preview, Image 4.0, Audio 1.0, and Elements.",
+      "source": "./plugins/kling-ai",
+      "category": "creative"
+    },
+    {
+      "name": "kling-ai-cn",
+      "description": "可灵 AI 国内站官方远程 MCP（https://klingai.com/mcp/plugin），支持可灵 4.5 Preview、图片 4.0、音频 1.0 与可复用主体。",
+      "source": "./plugins/kling-ai-cn",
+      "category": "creative"
+    }
+  ]
+}

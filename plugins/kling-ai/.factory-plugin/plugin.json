@@ -1,0 +1,13 @@
+{
+  "name": "kling-ai",
+  "version": "1.6.4",
+  "description": "Official Kling AI Global plugin for Factory Droid: video generation (Kling 4.5 Preview, Kling 4.0, Flash, draft_to_final_video), Image 4.0, Audio 1.0, motion control, and reusable Elements via hosted OAuth 2.1 MCP.",
+  "author": {
+    "name": "KLING AI Pte Ltd",
+    "email": "chenweibiao@kling.ai"
+  },
+  "homepage": "https://kling.ai/app/mcp/guide",
+  "repository": "https://github.com/klingai-tech/claude-plugin",
+  "license": "MIT",
+  "keywords": ["kling", "kling-ai", "video-generation", "image-generation", "audio-generation", "kling-4.5", "mcp"]
+}

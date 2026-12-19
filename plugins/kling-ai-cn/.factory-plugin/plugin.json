@@ -1,0 +1,13 @@
+{
+  "name": "kling-ai-cn",
+  "version": "1.5.4",
+  "description": "可灵 AI 国内站（klingai.com）官方 Factory Droid 插件：支持可灵 4.5 Preview、draft_to_final_video、可灵 4.0/Flash 视频生成、图片 4.0、音频 1.0、动作控制与可复用主体，OAuth 2.1 零密钥直连。",
+  "author": {
+    "name": "KLING AI Pte Ltd",
+    "email": "chenweibiao@kling.ai"
+  },
+  "homepage": "https://klingai.com/app/mcp/guide",
+  "repository": "https://github.com/klingai-tech/claude-plugin-cn",
+  "license": "MIT",
+  "keywords": ["kling", "kling-ai", "kling-ai-cn", "可灵", "video-generation", "image-generation", "audio-generation", "mcp"]
+}
